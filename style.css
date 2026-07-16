@@ -1,0 +1,293 @@
+/* ===========================
+   Reset
+=========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#EEF8CD;
+
+    color:#444;
+
+    text-align:center;
+
+    padding:40px;
+}
+
+/* ===========================
+   Heading
+=========================== */
+
+h1{
+
+    color:#444;
+
+    margin-bottom:35px;
+
+    font-size:38px;
+
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Controls
+=========================== */
+
+.controls{
+
+    margin:18px auto;
+}
+
+label{
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    color:#555;
+
+    margin-right:12px;
+}
+
+/* ===========================
+   Input & Select
+=========================== */
+
+input,
+select{
+
+    width:280px;
+
+    padding:12px;
+
+    font-size:16px;
+
+    border:2px solid #FFC5AA;
+
+    border-radius:10px;
+
+    background:white;
+
+    outline:none;
+
+    transition:.3s;
+}
+
+input:focus,
+select:focus{
+
+    border-color:#FF9D9D;
+
+    box-shadow:0 0 8px rgba(255,157,157,.35);
+}
+
+/* ===========================
+   Button
+=========================== */
+
+button{
+
+    margin-top:15px;
+
+    padding:12px 28px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#FF9D9D;
+
+    color:#444;
+
+    font-size:16px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    box-shadow:0 5px 12px rgba(0,0,0,.12);
+}
+
+button:hover{
+
+    background:#FFC5AA;
+
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   Message Box
+=========================== */
+
+#msg{
+
+    width:720px;
+
+    max-width:95%;
+
+    margin:35px auto;
+
+    padding:20px;
+
+    background:#BBF1D2;
+
+    border-left:8px solid #FF9D9D;
+
+    border-radius:12px;
+
+    text-align:left;
+
+    line-height:1.8;
+
+    font-size:17px;
+
+    box-shadow:0 8px 18px rgba(0,0,0,.08);
+}
+
+/* ===========================
+   Array Container
+=========================== */
+
+#arr{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:15px;
+
+    margin-top:25px;
+}
+
+/* ===========================
+   Number Boxes
+=========================== */
+
+.box{
+
+    width:65px;
+
+    height:65px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#BBF1D2;
+
+    border:2px solid #FFC5AA;
+
+    border-radius:12px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    color:#444;
+
+    box-shadow:0 5px 12px rgba(0,0,0,.08);
+
+    transition:.3s;
+}
+
+.box:hover{
+
+    transform:scale(1.08);
+}
+
+/* ===========================
+   Current Comparison
+=========================== */
+
+.active{
+
+    background:#FFC5AA;
+
+    border-color:#FF9D9D;
+
+    transform:scale(1.08);
+}
+
+/* ===========================
+   Swapping
+=========================== */
+
+.swap{
+
+    background:#FF9D9D;
+
+    color:white;
+
+    border-color:#FF9D9D;
+}
+
+/* ===========================
+   Sorted
+=========================== */
+
+.done{
+
+    background:#BBF1D2;
+
+    border:2px solid #58c58b;
+
+    color:#2f5e44;
+}
+
+/* ===========================
+   Mobile
+=========================== */
+
+@media(max-width:768px){
+
+    body{
+
+        padding:20px;
+    }
+
+    h1{
+
+        font-size:30px;
+    }
+
+    input,
+    select{
+
+        width:95%;
+    }
+
+    .box{
+
+        width:55px;
+        height:55px;
+
+        font-size:18px;
+    }
+
+    #msg{
+
+        width:100%;
+
+        font-size:15px;
+    }
+
+}

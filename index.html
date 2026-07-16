@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Simple DSA Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Simple DSA Visualizer</h1>
+
+    <!-- Algorithm Selection -->
+    <div class="controls">
+
+        <label for="algo">Choose Algorithm:</label>
+
+        <select id="algo">
+            <option value="bubble">Bubble Sort</option>
+        </select>
+
+    </div>
+
+    <!-- User Input -->
+    <div class="controls">
+
+        <label for="nums">Enter Numbers:</label>
+
+        <input
+            type="text"
+            id="nums"
+            value="5,2,8,1,7"
+            placeholder="Example: 5,2,8,1,7"
+        >
+
+    </div>
+
+    <!-- Buttons -->
+    <div class="controls">
+
+        <button onclick="start()">
+            Start Visualization
+        </button>
+
+    </div>
+
+    <!-- Message Area -->
+    <div id="msg"></div>
+
+    <!-- Array Display -->
+    <div id="arr"></div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
