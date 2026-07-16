@@ -1,0 +1,4 @@
+let arr=[];function sleep(ms){return new Promise(r=>setTimeout(r,ms));}
+function generateArray(){arr=[];let c=document.getElementById('array');c.innerHTML='';for(let i=0;i<20;i++){let v=Math.floor(Math.random()*250)+20;arr.push(v);let b=document.createElement('div');b.className='bar';b.style.height=v+'px';c.appendChild(b);}document.getElementById('info').innerText='Bubble Sort: Best O(n), Avg O(n²), Worst O(n²), Space O(1)';}
+async function startSort(){let bars=document.getElementsByClassName('bar');for(let i=0;i<arr.length-1;i++){for(let j=0;j<arr.length-i-1;j++){bars[j].style.background='red';bars[j+1].style.background='red';await sleep(80);if(arr[j]>arr[j+1]){[arr[j],arr[j+1]]=[arr[j+1],arr[j]];bars[j].style.height=arr[j]+'px';bars[j+1].style.height=arr[j+1]+'px';}bars[j].style.background='#3498db';bars[j+1].style.background='#3498db';}bars[arr.length-1-i].style.background='green';}bars[0].style.background='green';}
+generateArray();
